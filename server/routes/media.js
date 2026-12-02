@@ -7,7 +7,7 @@ const { authMiddleware } = require('../auth');
 
 router.use(authMiddleware);
 
-const uploadsBaseDir = path.join(__dirname, '..', '..', 'uploads');
+const { uploadsDir: uploadsBaseDir } = require('../paths');
 
 // Configure multer storage
 const storage = multer.diskStorage({

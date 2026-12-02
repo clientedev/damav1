@@ -26,7 +26,7 @@ app.use(express.json({ limit: '50mb' }));
 app.use(express.urlencoded({ extended: true, limit: '50mb' }));
 
 // Serve uploads statically
-const uploadsDir = path.join(__dirname, '..', 'uploads');
+const { uploadsDir } = require('./paths');
 app.use('/uploads', express.static(uploadsDir));
 
 // Auth routes
